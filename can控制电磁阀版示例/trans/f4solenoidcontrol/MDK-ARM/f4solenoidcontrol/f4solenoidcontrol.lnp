@@ -1,0 +1,26 @@
+--cpu=Cortex-M4.fp.sp
+"f4solenoidcontrol\startup_stm32f405xx.o"
+"f4solenoidcontrol\main.o"
+"f4solenoidcontrol\gpio.o"
+"f4solenoidcontrol\can.o"
+"f4solenoidcontrol\stm32f4xx_it.o"
+"f4solenoidcontrol\stm32f4xx_hal_msp.o"
+"f4solenoidcontrol\stm32f4xx_hal_can.o"
+"f4solenoidcontrol\stm32f4xx_hal_rcc.o"
+"f4solenoidcontrol\stm32f4xx_hal_rcc_ex.o"
+"f4solenoidcontrol\stm32f4xx_hal_flash.o"
+"f4solenoidcontrol\stm32f4xx_hal_flash_ex.o"
+"f4solenoidcontrol\stm32f4xx_hal_flash_ramfunc.o"
+"f4solenoidcontrol\stm32f4xx_hal_gpio.o"
+"f4solenoidcontrol\stm32f4xx_hal_dma_ex.o"
+"f4solenoidcontrol\stm32f4xx_hal_dma.o"
+"f4solenoidcontrol\stm32f4xx_hal_pwr.o"
+"f4solenoidcontrol\stm32f4xx_hal_pwr_ex.o"
+"f4solenoidcontrol\stm32f4xx_hal_cortex.o"
+"f4solenoidcontrol\stm32f4xx_hal.o"
+"f4solenoidcontrol\stm32f4xx_hal_exti.o"
+"f4solenoidcontrol\system_stm32f4xx.o"
+--strict --scatter "f4solenoidcontrol\f4solenoidcontrol.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "f4solenoidcontrol.map" -o f4solenoidcontrol\f4solenoidcontrol.axf

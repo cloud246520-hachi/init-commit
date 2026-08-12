@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>STM32F072C8T6 &mdash; &#x79fb;&#x4f4d;&#x5bc4;&#x5b58;&#x5668;&#x63a7;&#x5236;</title>
+            <style>
+/* From extension vscode.github */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+.vscode-dark img[src$=\#gh-light-mode-only],
+.vscode-light img[src$=\#gh-dark-mode-only],
+.vscode-high-contrast:not(.vscode-high-contrast-light) img[src$=\#gh-light-mode-only],
+.vscode-high-contrast-light img[src$=\#gh-dark-mode-only] {
+	display: none;
+}
+
+</style>
+            
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/highlight.css">
+<style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        </style>
+        <style>
+.task-list-item {
+    list-style-type: none;
+}
+
+.task-list-item-checkbox {
+    margin-left: -20px;
+    vertical-align: middle;
+    pointer-events: none;
+}
+</style>
+<style>
+:root {
+  --color-note: #0969da;
+  --color-tip: #1a7f37;
+  --color-warning: #9a6700;
+  --color-severe: #bc4c00;
+  --color-caution: #d1242f;
+  --color-important: #8250df;
+}
+
+</style>
+<style>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-note: #2f81f7;
+    --color-tip: #3fb950;
+    --color-warning: #d29922;
+    --color-severe: #db6d28;
+    --color-caution: #f85149;
+    --color-important: #a371f7;
+  }
+}
+
+</style>
+<style>
+.markdown-alert {
+  padding: 0.5rem 1rem;
+  margin-bottom: 16px;
+  color: inherit;
+  border-left: .25em solid #888;
+}
+
+.markdown-alert>:first-child {
+  margin-top: 0
+}
+
+.markdown-alert>:last-child {
+  margin-bottom: 0
+}
+
+.markdown-alert .markdown-alert-title {
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+  line-height: 1
+}
+
+.markdown-alert .markdown-alert-title .octicon {
+  margin-right: 0.5rem;
+  display: inline-block;
+  overflow: visible !important;
+  vertical-align: text-bottom;
+  fill: currentColor;
+}
+
+.markdown-alert.markdown-alert-note {
+  border-left-color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-note .markdown-alert-title {
+  color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-important {
+  border-left-color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-important .markdown-alert-title {
+  color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-warning {
+  border-left-color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-warning .markdown-alert-title {
+  color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-tip {
+  border-left-color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-tip .markdown-alert-title {
+  color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-caution {
+  border-left-color: var(--color-caution);
+}
+
+.markdown-alert.markdown-alert-caution .markdown-alert-title {
+  color: var(--color-caution);
+}
+
+</style>
+        
+        </head>
+        <body class="vscode-body vscode-light">
+            <span id="markdown-mermaid" aria-hidden="true" data-config="{&quot;darkModeTheme&quot;:&quot;vscode&quot;,&quot;lightModeTheme&quot;:&quot;vscode&quot;,&quot;maxTextSize&quot;:50000,&quot;clickDrag&quot;:&quot;alt&quot;,&quot;showControls&quot;:&quot;onHoverOrFocus&quot;,&quot;resizable&quot;:true,&quot;maxHeight&quot;:&quot;&quot;}"></span>
+				<h1 style="color: blue;">接收</h1>
+<h1 id="stm32f072c8t6--移位寄存器控制">STM32F072C8T6 — 移位寄存器控制</h1>
+<h2 id="硬件">硬件</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>规格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MCU</td>
+<td>STM32F072C8T6 (48-pin, Cortex-M0)</td>
+</tr>
+<tr>
+<td>时钟源</td>
+<td>HSI48 (48 MHz)</td>
+</tr>
+<tr>
+<td>系统时钟</td>
+<td>48 MHz (AHB/APB1 均不分频)</td>
+</tr>
+<tr>
+<td>CAN 收发器</td>
+<td>PB8 (CAN_RX) / PB9 (CAN_TX), AF4</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="引脚分配">引脚分配</h2>
+<h3 id="can">CAN</h3>
+<table>
+<thead>
+<tr>
+<th>引脚</th>
+<th>方向</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PB8</td>
+<td>输入</td>
+<td>CAN_RX</td>
+</tr>
+<tr>
+<td>PB9</td>
+<td>输出</td>
+<td>CAN_TX</td>
+</tr>
+</tbody>
+</table>
+<h3 id="74hc595-移位寄存器">74HC595 移位寄存器</h3>
+<table>
+<thead>
+<tr>
+<th>引脚</th>
+<th>接 74HC595</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PA0</td>
+<td>SCK (11脚)</td>
+<td>移位时钟，上升沿移入数据</td>
+</tr>
+<tr>
+<td>PA1</td>
+<td>RCK (12脚)</td>
+<td>锁存时钟，上升沿输出到 QA~QH</td>
+</tr>
+<tr>
+<td>PA2</td>
+<td>SI (14脚)</td>
+<td>串行数据输入</td>
+</tr>
+</tbody>
+</table>
+<h3 id="指示灯">指示灯</h3>
+<table>
+<thead>
+<tr>
+<th>引脚</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PB4</td>
+<td>接收心跳 LED，每收到一帧翻转一次</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="can-配置">CAN 配置</h2>
+<h3 id="波特率1-mbps">波特率：1 Mbps</h3>
+<pre><code>CAN 时钟 = PCLK1 = 48 MHz
+TQ = 48 MHz / Prescaler(3) = 16 MHz
+每 bit = 1 (Sync) + 13 (BS1) + 2 (BS2) = 16 TQ
+波特率 = 16 MHz / 16 = 1 Mbps
+采样点 = (1+13)/16 = 87.5%
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prescaler</td>
+<td>3</td>
+</tr>
+<tr>
+<td>BS1</td>
+<td>13 TQ</td>
+</tr>
+<tr>
+<td>BS2</td>
+<td>2 TQ</td>
+</tr>
+<tr>
+<td>SJW</td>
+<td>1 TQ</td>
+</tr>
+<tr>
+<td>Mode</td>
+<td>Normal</td>
+</tr>
+</tbody>
+</table>
+<h3 id="滤波器">滤波器</h3>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>模式</td>
+<td>ID Mask (标识符掩码模式)</td>
+</tr>
+<tr>
+<td>目标 ID</td>
+<td><code>0x123</code> (根据需求自行修改)</td>
+</tr>
+<tr>
+<td>掩码</td>
+<td><code>0x7FF</code> (精确匹配所有 11 位)</td>
+</tr>
+<tr>
+<td>FIFO</td>
+<td>FIFO0</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="软件">软件</h2>
+<h3 id="数据流">数据流</h3>
+<pre><code>CAN 总线
+  │
+  ▼
+PB8/PB9 → CAN 外设 → RX FIFO0
+  │
+  ▼
+CEC_CAN_IRQHandler (stm32f0xx_it.c)
+  └─ HAL_CAN_IRQHandler (HAL 库)
+       └─ HAL_CAN_RxFifo0MsgPendingCallback (can.c)  ← 中断上下文
+            ├─ HAL_CAN_GetRxMessage()     读取帧数据
+            ├─ 填充 g_canReceivedData     全局结构体
+            ├─ canDataReceived = 1        通知主循环
+            └─ Register_SetByCANData()    直接控制 74HC595 ← 关键！
+                 ├─ Register_SendByte()   移位输出 8 位
+                 └─ Register_Update()     RCK 锁存
+  │
+  ▼
+主循环 (main.c)
+  └─ if (canDataReceived)
+       ├─ HAL_GPIO_TogglePin(PB4)  翻转心跳 LED
+       ├─ CAN_ClearReceivedFlag()  清除标志
+       └─ __WFI()                  休眠等中断
+</code></pre>
+<h3 id="中断配置">中断配置</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中断向量</td>
+<td><code>CEC_CAN_IRQn</code></td>
+</tr>
+<tr>
+<td>优先级</td>
+<td>(自己设置，默认0)</td>
+</tr>
+<tr>
+<td>触发源</td>
+<td><code>CAN_IT_RX_FIFO0_MSG_PENDING</code></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="全局变量">全局变量</h3>
+<table>
+<thead>
+<tr>
+<th>变量</th>
+<th>类型</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>g_canReceivedData</code></td>
+<td><code>CAN_DataTypeDef</code></td>
+<td>最新接收帧的完整数据</td>
+</tr>
+<tr>
+<td><code>canDataReceived</code></td>
+<td><code>volatile uint8_t</code></td>
+<td>接收标志 (中断置 1，用户清 0)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="74hc595-控制-api">74HC595 控制 API</h2>
+<table>
+<thead>
+<tr>
+<th>函数</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Register_Init()</code></td>
+<td>初始化 PA0/PA1/PA2 为推挽输出，全部拉低</td>
+</tr>
+<tr>
+<td><code>Register_SendByte(data)</code></td>
+<td>发送 1 字节到移位寄存器 (MSB first)</td>
+</tr>
+<tr>
+<td><code>Register_Update()</code></td>
+<td>RCK 锁存，更新输出引脚 QA~QH</td>
+</tr>
+<tr>
+<td><code>Register_SetChannel(ch, state)</code></td>
+<td>逐通道控制 (ch: 1-4, state: 0/1)</td>
+</tr>
+<tr>
+<td><code>Register_SetByCANData(value)</code></td>
+<td><strong>位掩码一次性控制 4 通道</strong> (value: 0-15)</td>
+</tr>
+<tr>
+<td><code>Register_Clear()</code></td>
+<td>全部输出清零</td>
+</tr>
+<tr>
+<td><code>Register_GetValue()</code></td>
+<td>返回当前寄存器值</td>
+</tr>
+</tbody>
+</table>
+<h3 id="register_setbycandata-控制值">Register_SetByCANData 控制值</h3>
+<table>
+<thead>
+<tr>
+<th>value</th>
+<th>QA (CH1)</th>
+<th>QB (CH2)</th>
+<th>QC (CH3)</th>
+<th>QD (CH4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>OFF</td>
+<td>OFF</td>
+<td>OFF</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>1</td>
+<td><strong>ON</strong></td>
+<td>OFF</td>
+<td>OFF</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>2</td>
+<td>OFF</td>
+<td><strong>ON</strong></td>
+<td>OFF</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>ON</strong></td>
+<td><strong>ON</strong></td>
+<td>OFF</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>4</td>
+<td>OFF</td>
+<td>OFF</td>
+<td><strong>ON</strong></td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>值 = bit0×1 + bit1×2 + bit2×4 + bit3×8，每个 bit 对应一个通道。</p>
+</blockquote>
+<hr>
+<h1 style="color: blue;">发送</h1>
+<h1 id="can-控制电磁阀-说明f4为例">CAN 控制电磁阀 说明（F4为例）</h1>
+<hr>
+<h2 id="一硬件连接">一、硬件连接</h2>
+<table>
+<thead>
+<tr>
+<th>引脚</th>
+<th>功能</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PA11</td>
+<td>CAN1_RX</td>
+<td>接收</td>
+</tr>
+<tr>
+<td>PA12</td>
+<td>CAN1_TX</td>
+<td>发送</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="二can-配置一览">二、CAN 配置一览</h2>
+<h3 id="波特率">波特率</h3>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>APB1 时钟</td>
+<td><strong>42 MHz</strong></td>
+<td>CAN1 挂载在 APB1</td>
+</tr>
+<tr>
+<td>Prescaler</td>
+<td><strong>3</strong></td>
+<td>分频系数</td>
+</tr>
+<tr>
+<td>CAN 内核时钟</td>
+<td><strong>14 MHz</strong></td>
+<td>42 ÷ 3</td>
+</tr>
+<tr>
+<td>TimeSeg1</td>
+<td><strong>9 TQ</strong></td>
+<td>BS1</td>
+</tr>
+<tr>
+<td>TimeSeg2</td>
+<td><strong>4 TQ</strong></td>
+<td>BS2</td>
+</tr>
+<tr>
+<td>SJW</td>
+<td><strong>1 TQ</strong></td>
+<td>同步跳转宽度</td>
+</tr>
+<tr>
+<td>单比特 TQ 总数</td>
+<td><strong>14 TQ</strong></td>
+<td>1 (SYNC) + 9 + 4</td>
+</tr>
+<tr>
+<td><strong>波特率</strong></td>
+<td><strong>1 Mbps</strong></td>
+<td>14 MHz ÷ 14</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="三发送函数">三、发送函数</h2>
+<h3 id="31-函数原型">3.1 函数原型</h3>
+<pre><code class="language-c">HAL_StatusTypeDef <span class="hljs-title function_">CAN_SendData</span><span class="hljs-params">(<span class="hljs-type">uint8_t</span> data)</span>;
+</code></pre>
+<p>定义在 <code>Core/Src/can.c</code>，声明在 <code>Core/Inc/can.h</code>。</p>
+<h3 id="32-报文格式">3.2 报文格式</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>帧类型</td>
+<td><strong>标准帧</strong> (<code>CAN_ID_STD</code>)</td>
+<td>11-bit ID</td>
+</tr>
+<tr>
+<td>标准 ID</td>
+<td><strong>0x123</strong></td>
+<td>可根据协议修改</td>
+</tr>
+<tr>
+<td>帧格式</td>
+<td><strong>数据帧</strong> (<code>CAN_RTR_DATA</code>)</td>
+<td>非远程帧</td>
+</tr>
+<tr>
+<td>DLC</td>
+<td><strong>8 字节</strong></td>
+<td>数据长度固定 8 字节</td>
+</tr>
+<tr>
+<td>Data[0]</td>
+<td><code>data</code> (变量)</td>
+<td>bit0=CH1, bit1=CH2, bit2=CH3, bit3=CH4</td>
+</tr>
+<tr>
+<td>Data[1..7]</td>
+<td><code>0x00</code></td>
+<td>预留</td>
+</tr>
+</tbody>
+</table>
+<h3 id="33-发送函数源码">3.3 发送函数源码</h3>
+<pre><code class="language-c">HAL_StatusTypeDef <span class="hljs-title function_">CAN_SendData</span><span class="hljs-params">(<span class="hljs-type">uint8_t</span> data)</span>
+{
+    CAN_TxHeaderTypeDef   TxHeader;
+    <span class="hljs-type">uint32_t</span>              TxMailbox;
+    <span class="hljs-type">uint8_t</span>               TxData[<span class="hljs-number">8</span>] = {<span class="hljs-number">0</span>};
+
+    TxData[<span class="hljs-number">0</span>] = data;                       <span class="hljs-comment">// 第一个字节由用户定义</span>
+
+    TxHeader.StdId = <span class="hljs-number">0x123</span>;                 <span class="hljs-comment">// 标准ID</span>
+    TxHeader.ExtId = <span class="hljs-number">0</span>;
+    TxHeader.IDE = CAN_ID_STD;              <span class="hljs-comment">// 标准帧</span>
+    TxHeader.RTR = CAN_RTR_DATA;            <span class="hljs-comment">// 数据帧</span>
+    TxHeader.DLC = <span class="hljs-number">8</span>;                       <span class="hljs-comment">// 数据长度8字节</span>
+    TxHeader.TransmitGlobalTime = DISABLE;
+
+    <span class="hljs-keyword">return</span> HAL_CAN_AddTxMessage(&amp;hcan1, &amp;TxHeader, TxData, &amp;TxMailbox);
+}
+</code></pre>
+<hr>
+<h2 id="四主循环发送逻辑">四、主循环发送逻辑</h2>
+<p>位于 <code>Core/Src/main.c</code>：</p>
+<pre><code class="language-c"><span class="hljs-comment">// 全局变量</span>
+<span class="hljs-type">uint8_t</span> canData = <span class="hljs-number">0</span>;       <span class="hljs-comment">// bit0=CH1, bit1=CH2, bit2=CH3, bit3=CH4</span>
+<span class="hljs-type">uint8_t</span> lastCanData = <span class="hljs-number">0xFF</span>; <span class="hljs-comment">// 上次已发送的值（0xFF 确保首次发送）</span>
+
+<span class="hljs-comment">// 主循环</span>
+<span class="hljs-keyword">while</span> (<span class="hljs-number">1</span>)
+{
+    <span class="hljs-keyword">if</span> (canData != lastCanData)                   <span class="hljs-comment">// ① 仅在数据变化时发送</span>
+    {
+        <span class="hljs-keyword">if</span> (CAN_SendData(canData) == HAL_OK)      <span class="hljs-comment">// ② 检查发送是否成功</span>
+        {
+            lastCanData = canData;                <span class="hljs-comment">// ③ 成功才更新缓存值</span>
+        }
+    }
+    HAL_Delay(<span class="hljs-number">10</span>);                                <span class="hljs-comment">// 10ms 轮询间隔</span>
+}
+</code></pre>
+<hr>
+<p><em>生成日期：2026-06-17</em></p>
+
+            
+            
+        </body>
+        </html>

@@ -1,0 +1,523 @@
+Dependencies for Project 'soleniodnew', Target 'soleniodnew': (DO NOT MODIFY !)
+CompilerVersion: 6220000::V6.22::ARMCLANG
+F (startup_stm32f072xb.s)(0x6A28FF39)(--target=arm-arm-none-eabi -mcpu=cortex-m0 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 540" -Wa,armasm,--pd,"STM32F072xB SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o soleniodnew/startup_stm32f072xb.o)
+F (../Core/Src/register.c)(0x6A2D60D4)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/register.o -MMD)
+I (..\Core\Inc\main.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+I (..\Core\Inc\register.h)(0x6A2D621D)
+I (..\Core\Inc\can.h)(0x6A324A1C)
+F (../Core/Src/main.c)(0x6A3EAE28)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/main.o -MMD)
+I (..\Core\Inc\main.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+I (..\Core\Inc\can.h)(0x6A324A1C)
+I (..\Core\Inc\gpio.h)(0x6A28FF38)
+I (..\Core\Inc\register.h)(0x6A2D621D)
+F (../Core/Src/gpio.c)(0x6A28FF38)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/gpio.o -MMD)
+I (..\Core\Inc\gpio.h)(0x6A28FF38)
+I (..\Core\Inc\main.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (../Core/Src/can.c)(0x6A492C76)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/can.o -MMD)
+I (..\Core\Inc\can.h)(0x6A324A1C)
+I (..\Core\Inc\main.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+I (..\Core\Inc\register.h)(0x6A2D621D)
+F (../Core/Src/stm32f0xx_it.c)(0x6A2E6080)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_it.o -MMD)
+I (..\Core\Inc\main.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_it.h)(0x6A21A71A)
+I (..\Core\Inc\can.h)(0x6A324A1C)
+F (../Core/Src/stm32f0xx_hal_msp.c)(0x6A28FF38)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_msp.o -MMD)
+I (..\Core\Inc\main.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_can.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_can.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_rcc.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_rcc_ex.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c)(0x6A2D5C9D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_i2c.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_i2c_ex.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_gpio.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_dma.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_cortex.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_pwr.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_pwr_ex.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_flash.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_flash_ex.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c)(0x6A21A713)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/stm32f0xx_hal_exti.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
+F (../Core/Src/system_stm32f0xx.c)(0x6A21A715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I C:/Users/ASUS/STM32Cube/Repository/STM32Cube_FW_F0_V1.11.6/Drivers/CMSIS/Include-I./RTE/_soleniodnew-ID:/keil/ARM/CMSIS/6.1.0/CMSIS/Core/Include-D__UVISION_VERSION="540" -DSTM32F072xB -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F072xB-o soleniodnew/system_stm32f0xx.o -MMD)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f072xb.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Include\core_cm0.h)(0x6A21A714)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6A21A715)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal.h)(0x6A21A713)
+I (..\Core\Inc\stm32f0xx_hal_conf.h)(0x6A21A71B)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_def.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_rcc_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_gpio_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_exti.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_dma_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_cortex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_can.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_flash_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_i2c_ex.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr.h)(0x6A21A713)
+I (C:\Users\ASUS\STM32Cube\Repository\STM32Cube_FW_F0_V1.11.6\Drivers\STM32F0xx_HAL_Driver\Inc\stm32f0xx_hal_pwr_ex.h)(0x6A21A713)
